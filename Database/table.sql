@@ -1,4 +1,4 @@
--- Active: 1796480868170@@127.0.0.1@5432@sante
+-- Active: 1795433333176@@127.0.0.1@3306@sante
 CREATE TABLE Patient (
     id SERIAL PRIMARY KEY,
     nom VARCHAR(100) NOT NULL,
