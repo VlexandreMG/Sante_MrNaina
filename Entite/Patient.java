@@ -9,6 +9,22 @@ public class Patient {
 
     };
 
+    public String getNom() {
+        return this.nom;
+    }
+
+    public void setNom(String nom) {
+        this.nom = nom;
+    }
+
+    public int getAge() {
+        return this.age;
+    }
+
+    public void setAge(int age) {
+        this.age = age;
+    }
+
     public int getId() {
         return this.id;
     }
