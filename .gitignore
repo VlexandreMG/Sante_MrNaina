@@ -1,0 +1,6 @@
+# Ignorer le dossier de compilation build
+build/
+# Ignorer les fichiers de classe générés
+*.class
+# Ignorer les fichiers de configuration potentiels
+config.properties
