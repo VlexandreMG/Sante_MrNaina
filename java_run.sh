@@ -1,4 +1,4 @@
 #!/bin/bash
-javac -cp ".:Lib/*" ./Test/*.java
+javac -cp ".:Lib/*" ./Utils/*.java
 
-java -cp ".:Lib/*" Test.TestConnexion
+java -cp ".:Lib/*" Utils.OpenConnection
