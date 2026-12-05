@@ -11,8 +11,12 @@ public class OpenConnection {
 
     public OpenConnection() {};
 
-    public static Connection openConnection(url,user,mdp) {
-        return DriverManager.getConnection(url,user,mdp);
+    public static Connection openConnection(String url, String user, String mdp) throws Exception{
+        try (Connection c = DriverManager.getConnection(url,user,mdp)) {
+            return c;
+        } catch (Exception e) {
+            throw new Exception("N'arrive pas à se connecter à la base." + e);
+        }
     }
 
 }
