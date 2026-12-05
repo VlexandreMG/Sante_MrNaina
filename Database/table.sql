@@ -1,0 +1,6 @@
+-- Active: 1796480868170@@127.0.0.1@5432@sante
+CREATE TABLE Patient (
+    id SERIAL PRIMARY KEY,
+    nom VARCHAR(100) NOT NULL,
+    age INT NOT NULL
+);
